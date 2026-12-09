@@ -1,19 +1,19 @@
 {
-    "version": "0.244.0",
+    "version": "0.245.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avivsinai/agent-message-queue/releases/download/v0.244.0/amq_0.244.0_windows_amd64.zip",
+            "url": "https://github.com/avivsinai/agent-message-queue/releases/download/v0.245.0/amq_0.245.0_windows_amd64.zip",
             "bin": [
                 "amq.exe"
             ],
-            "hash": "0e5e6e49bbd41ebfad8f3b862fbf2cec001122655461d54ecd6decdce4c285e7"
+            "hash": "691e133a885927f5a5c2d2f437d2f3f5e862e22204076f02c4e1e0f2705e9093"
         },
         "arm64": {
-            "url": "https://github.com/avivsinai/agent-message-queue/releases/download/v0.244.0/amq_0.244.0_windows_arm64.zip",
+            "url": "https://github.com/avivsinai/agent-message-queue/releases/download/v0.245.0/amq_0.245.0_windows_arm64.zip",
             "bin": [
                 "amq.exe"
             ],
-            "hash": "81e8e979d0605a35e7b9b45ce155440c0817ea0efb0a4b7d2eab1a3f8f301789"
+            "hash": "8dbb9614a0bbe0d10a67d6974b90a443943e07f9d0a72e90e01aee2efb543304"
         }
     },
     "homepage": "https://github.com/avivsinai/agent-message-queue",
