@@ -1,12 +1,12 @@
 {
-    "version": "0.5.115",
+    "version": "0.5.116",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avivsinai/yoetz/releases/download/v0.5.115/yoetz-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/avivsinai/yoetz/releases/download/v0.5.116/yoetz-x86_64-pc-windows-msvc.zip",
             "bin": [
                 "yoetz.exe"
             ],
-            "hash": "b8f1aceef51b88e45ae30e1f0a963677f66210caa388c46b8ec2a58b0ca05e7b"
+            "hash": "db483be1da38c59e84888a59cba1de2c73f1c2b8f9bb787615afc39da99d1e78"
         }
     },
     "homepage": "https://github.com/avivsinai/yoetz",
