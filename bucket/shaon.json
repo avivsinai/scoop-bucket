@@ -1,12 +1,12 @@
 {
-    "version": "0.14.9",
+    "version": "0.14.10",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avivsinai/shaon/releases/download/v0.14.9/shaon-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/avivsinai/shaon/releases/download/v0.14.10/shaon-x86_64-pc-windows-msvc.zip",
             "bin": [
                 "shaon.exe"
             ],
-            "hash": "53b09768f8f7f5cc01f9bd301756b9ac91c2d064e2fd4e1a73d655edb2356eed"
+            "hash": "7831515877d646e638a67161bb74b5b5bcb070452b49465d2816d570bbb84467"
         }
     },
     "homepage": "https://github.com/avivsinai/shaon",
