@@ -1,12 +1,12 @@
 {
-    "version": "0.0.49",
+    "version": "0.0.50",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.49/jk_0.0.49_windows_x86_64.zip",
+            "url": "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.50/jk_0.0.50_windows_x86_64.zip",
             "bin": [
                 "jk.exe"
             ],
-            "hash": "5154c04bdffb1d57f214907c80a41a88691292267aa2b235261e8041e8754235"
+            "hash": "c851ab5a84b49bddd2f130a4fe66bc179f446e25626ed3ad0c320c651c5db9e9"
         }
     },
     "homepage": "https://github.com/avivsinai/jenkins-cli",
