@@ -1,12 +1,12 @@
 {
-    "version": "0.46.0",
+    "version": "0.47.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.46.0/bkt_0.46.0_windows_x86_64.zip",
+            "url": "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.47.0/bkt_0.47.0_windows_x86_64.zip",
             "bin": [
                 "bkt.exe"
             ],
-            "hash": "24e244b8218b34c49a213b9e81e0ea9ea22e3e01673dcfccfe5c12fb12257289"
+            "hash": "9720c204e6507f98dfaaf74d3f97c772c9fee69fe6fbc0feb41e9cef5b403610"
         }
     },
     "homepage": "https://github.com/avivsinai/bitbucket-cli",
